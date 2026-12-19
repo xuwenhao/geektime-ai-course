@@ -34,7 +34,7 @@ conda activate geektime
 conda env update --file conda-env.yml
 ```
 
-使用Pip
+使用Pip（需要 Python >=3.12）
 ```
 pip install -r requirements.txt
 ```

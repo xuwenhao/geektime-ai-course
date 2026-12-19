@@ -31,7 +31,7 @@ conda activate geektime
 conda env update --file conda-env.yml
 ```
 
-Or you could use pip as well
+Or you could use pip as well (requires Python >=3.12)
 ```
 pip install -r requirements.txt
 ```
